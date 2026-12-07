@@ -1,50 +1,39 @@
-# Hi there, I'm sakocat! 👋
+<div align="center">
+  <a href="https://github.com/sakocat">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+sakocat;Cloud+Computing+%C2%B7+Virtualization+%C2%B7+Automation;Python+%C2%B7+SQL+%C2%B7+PHP" alt="Typing SVG" />
+  </a>
+</div>
 
-🎓 **Student | Cloud Computing Enthusiast**
+<p align="center">
+  Cloud Computing enthusiast · Exploring new tech &amp; building lightweight automation tools.<br/>
+  <sub>我是废物 · AI真好用</sub>
+</p>
 
----
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,php,mysql,linux,docker,cloudflare,git,githubactions&perline=8" alt="Tech Stack" />
+</div>
 
-## 🌐 About Me
+<br/>
 
-
-- ☁️ Focus: Cloud Computing
-
-
-## 🚀 Skills & Interests
-- Python scripting for automation & data analysis
-- SQL for database management
-- PHP for web development & backend
-- Cloud platforms & virtualization
-
-## 📊 GitHub Profile Views
-![Profile Views](https://count.getloli.com/@sakocat-github-1760086716?name=sakocat-github-1760086716&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
-
-
-## 💡 Fun Fact
-喜欢探索新技术，也喜欢用代码让世界变得更有趣！
+<div align="center">
+  <img src="https://count.getloli.com/@sakocat-github-1760086716?name=sakocat-github-1760086716&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" />
+</div>
 
 ---
 
-我是废物
+<details>
+  <summary>📌 纪念：账号解封记录 &amp; 与客服的“友善”沟通</summary>
 
-Thanks for stopping by! 欢迎通过邮箱联系我，或在 GitHub 留言～
+<br/>
 
+### 我的账号终于解封了，但我真的很气！
 
-
-
-
-
-
-
-
-
-### 😤 我的账号终于解封了，但我真的很气！
-
-我只是正常使用 GitHub，结果却莫名其妙被系统标记为“需要人工审核”，导致账号被限制访问。这段时间我无法提交代码、无法参与项目协作，甚至别人连查看自己的仓库都做不到
+我只是正常使用 GitHub，结果却莫名其妙被系统标记为“需要人工审核”，导致账号被限制访问。这段时间我无法提交代码、无法参与项目协作，甚至别人连查看自己的仓库都做不到。
 
 GitHub 的自动检测系统太不透明了，连个明确的理由都不给。虽然现在解封了，但这段经历让我对平台的信任大打折扣。
 
 > **我不是机器人，我是开发者。请尊重我们的时间和努力。**
 
+![与 GitHub 客服的沟通记录](./image.png)
 
-AI真好用
+</details>
