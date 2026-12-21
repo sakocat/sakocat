@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 134" width="432" height="134" role="img" aria-label="skoqaq/Cloudflare_IP_Scanner collaboration card">
+  <title>skoqaq/Cloudflare_IP_Scanner</title>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="431" height="133" rx="12" fill="#FFFBFD" stroke="#E9D5E1" stroke-width="1"/>
+
+  <g transform="translate(20 18)" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8.5"/><line x1="2.5" y1="11" x2="19.5" y2="11"/><ellipse cx="11" cy="11" rx="3.8" ry="8.5"/></g>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="52" y="34" font-size="15" font-weight="700" fill="#23182B">skoqaq/Cloudflare_IP_Scanner</text>
+
+  <rect x="315" y="20" width="97" height="22" rx="11" fill="#F3E8FF" stroke="#E9D5FF" stroke-width="1"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="363.5" y="35" font-size="11" fill="#7C3AED" text-anchor="middle">Collaborator</text>
+
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="66" font-size="12.5" fill="#5C4B6B">Multithreaded Cloudflare Anycast IP latency</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="84" font-size="12.5" fill="#5C4B6B">and CF-RAY colo scanner with signed builds.</text>
+
+  <line x1="20" y1="97" x2="412" y2="97" stroke="#E9D5E1" stroke-width="1"/>
+  <circle cx="24.5" cy="111" r="4.5" fill="#3572A5"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="36" y="115" font-size="11.5" fill="#847194">Python · Anycast · Networking</text>
+</svg>

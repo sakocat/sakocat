@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 134" width="432" height="134" role="img" aria-label="sakocat/tsec-clienterr collaboration card">
+  <title>sakocat/tsec-clienterr</title>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="431" height="133" rx="12" fill="#FFFBFD" stroke="#E9D5E1" stroke-width="1"/>
+
+  <g transform="translate(20 18)" fill="none" stroke="#DB2777" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5 H13 L17.5 7 V19.5 H5 Z"/><polyline points="13,2.5 13,7 17.5,7"/><line x1="8" y1="11.5" x2="14.5" y2="11.5"/><line x1="8" y1="15" x2="12.5" y2="15"/></g>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="52" y="34" font-size="15" font-weight="700" fill="#23182B">sakocat/tsec-clienterr</text>
+
+  <rect x="358" y="20" width="54" height="22" rx="11" fill="#FCE7F3" stroke="#FBCFE8" stroke-width="1"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="385" y="35" font-size="11" fill="#DB2777" text-anchor="middle">Owner</text>
+
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="66" font-size="12.5" fill="#5C4B6B">Custom WAF block pages and minimalist static</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="84" font-size="12.5" fill="#5C4B6B">HTTP status and error page templates.</text>
+
+  <line x1="20" y1="97" x2="412" y2="97" stroke="#E9D5E1" stroke-width="1"/>
+  <circle cx="24.5" cy="111" r="4.5" fill="#F1E05A"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="36" y="115" font-size="11.5" fill="#847194">HTML/CSS · WAF · Nginx</text>
+</svg>

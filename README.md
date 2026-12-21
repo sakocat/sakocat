@@ -1,52 +1,60 @@
 <div align="center">
-  <a href="https://github.com/sakocat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=F472B6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+sakocat;Cloud+Computing+%C2%B7+Virtualization+%C2%B7+DevOps+Automation;Python+%C2%B7+SQL+%C2%B7+PHP+%C2%B7+Containers+%26+CI%2FCD" alt="sakocat typing banner" />
+  <a href="https://github.com/sakocat.gpg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+      <img alt="sakocat cat-ops container and CI lab banner" src="assets/hero-dark.svg" width="100%" />
+    </picture>
   </a>
-
-  <p>
-    Cloud computing &amp; virtualization enthusiast · Automating workflows, reviewing code &amp; tinkering with containers.<br/>
-    <sub>我是废物 · AI真好用</sub>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Focus-Cloud_%26_Automation-f472b6?style=flat-square" alt="Focus: Cloud & Automation" />
-    <a href="https://github.com/sakocat.gpg"><img src="https://img.shields.io/badge/Commits-GPG_Verified-22c55e?style=flat-square&logo=git&logoColor=white" alt="GPG Verified Commits" /></a>
-    <a href="https://github.com/skoqaq"><img src="https://img.shields.io/badge/Collab-%40skoqaq-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Collaborator @skoqaq" /></a>
-  </p>
 </div>
-
----
-
-### What I work on
-
-- **Cloud & virtualization**: Linux VPS operations, Alpine/Debian container hardening, and reverse-proxy stacks (`Nginx`, `Docker`, `Cloudflare`).
-- **Automation & CI/CD**: GitHub Actions pipelines, cross-forge repository mirroring, release verification, and scheduled maintenance scripts.
-- **Tooling & code review**: Co-maintaining lightweight CLI utilities, test suites, and documentation with [`@skoqaq`](https://github.com/skoqaq).
-
-### Toolbox
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,php,mysql,redis,bash,debian,docker,cloudflare,nginx,git,githubactions&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,php,mysql,redis,bash,debian,docker,cloudflare,nginx,git,githubactions&perline=11&theme=light" />
-    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=py,php,mysql,redis,bash,debian,docker,cloudflare,nginx,git,githubactions&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakocat/sakocat/output/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakocat/sakocat/output/telemetry-light.svg" />
+    <img alt="Live lab telemetry for sakocat" src="https://raw.githubusercontent.com/sakocat/sakocat/output/telemetry-dark.svg" width="100%" />
   </picture>
 </div>
 
-### Recent collaborations and repositories
+### Collaborations and repositories
 
-| Repository | Role & focus |
-| :--- | :--- |
-| [**skoqaq/win-sign-helper**](https://github.com/skoqaq/win-sign-helper) | Co-testing and reviewing Authenticode, Certum SimplySign cloud, and remote HTTP signing workflows |
-| [**skoqaq/Cloudflare_IP_Scanner**](https://github.com/skoqaq/Cloudflare_IP_Scanner) | Multithreaded Anycast IP latency and `CF-RAY` colo scanner |
-| [**skoqaq/cdn-control-panel**](https://github.com/skoqaq/cdn-control-panel) | Lightweight Go/Gin multi-node CDN management panel |
-| [**skoqaq/wechatpay-bill-utils**](https://github.com/skoqaq/wechatpay-bill-utils) | CLI batch extraction and CSV merging utilities for WeChat Pay bills |
-| [**skoqaq/del-gitlab-repos**](https://github.com/skoqaq/del-gitlab-repos) | Interactive `curses` TUI and CLI for batch GitLab project cleanup |
-| [**sakocat/tsec-clienterr**](https://github.com/sakocat/tsec-clienterr) | Custom WAF block pages and HTTP error page templates |
+<p align="center">
+  <a href="https://github.com/skoqaq/win-sign-helper">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/win-sign-helper-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/win-sign-helper-light.svg" />
+      <img alt="skoqaq/win-sign-helper collaboration card" src="assets/cards/win-sign-helper-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/skoqaq/Cloudflare_IP_Scanner">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cloudflare-ip-scanner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/cloudflare-ip-scanner-light.svg" />
+      <img alt="skoqaq/Cloudflare_IP_Scanner collaboration card" src="assets/cards/cloudflare-ip-scanner-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/skoqaq/cdn-control-panel">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cdn-control-panel-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/cdn-control-panel-light.svg" />
+      <img alt="skoqaq/cdn-control-panel collaboration card" src="assets/cards/cdn-control-panel-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/sakocat/tsec-clienterr">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/tsec-clienterr-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/tsec-clienterr-light.svg" />
+      <img alt="sakocat/tsec-clienterr collaboration card" src="assets/cards/tsec-clienterr-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-### Activity
+More collaborations: [`skoqaq/wechatpay-bill-utils`](https://github.com/skoqaq/wechatpay-bill-utils) and [`skoqaq/del-gitlab-repos`](https://github.com/skoqaq/del-gitlab-repos).
+
+### Contribution graph
 
 <div align="center">
   <picture>
