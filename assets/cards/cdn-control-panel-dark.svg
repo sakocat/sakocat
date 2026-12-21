@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 134" width="432" height="134" role="img" aria-label="skoqaq/cdn-control-panel collaboration card">
+  <title>skoqaq/cdn-control-panel</title>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="431" height="133" rx="12" fill="#15121C" stroke="#2E263D" stroke-width="1"/>
+
+  <g transform="translate(20 18)" fill="none" stroke="#C084FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="19" y2="6"/><circle cx="8" cy="6" r="2.2" fill="#15121C"/><line x1="3" y1="11" x2="19" y2="11"/><circle cx="14.5" cy="11" r="2.2" fill="#15121C"/><line x1="3" y1="16" x2="19" y2="16"/><circle cx="9.5" cy="16" r="2.2" fill="#15121C"/></g>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="52" y="34" font-size="15" font-weight="700" fill="#F5EFFA">skoqaq/cdn-control-panel</text>
+
+  <rect x="315" y="20" width="97" height="22" rx="11" fill="#261838" stroke="#482D6B" stroke-width="1"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="363.5" y="35" font-size="11" fill="#C084FC" text-anchor="middle">Collaborator</text>
+
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="66" font-size="12.5" fill="#B3A5C4">Lightweight Go and Gin web control panel</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="20" y="84" font-size="12.5" fill="#B3A5C4">for multi-node CDN routing and virtual hosts.</text>
+
+  <line x1="20" y1="97" x2="412" y2="97" stroke="#2E263D" stroke-width="1"/>
+  <circle cx="24.5" cy="111" r="4.5" fill="#00ADD8"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="36" y="115" font-size="11.5" fill="#7D6E91">Go · Gin · Edge Infrastructure</text>
+</svg>
