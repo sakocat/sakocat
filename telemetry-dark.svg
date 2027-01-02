@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-label="sakocat lab focus and collaboration telemetry">
+  <title>sakocat lab focus and collaboration telemetry</title>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <clipPath id="langbar"><rect x="474" y="120" width="382" height="9" rx="4.5"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="429" height="187" rx="12" fill="#15121C" stroke="#2E263D" stroke-width="1"/>
+  <rect x="450.5" y="0.5" width="429" height="187" rx="12" fill="#15121C" stroke="#2E263D" stroke-width="1"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="24" y="36" font-size="15" font-weight="700" fill="#F5EFFA">Lab focus</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="406" y="36" font-size="11.5" fill="#7D6E91" text-anchor="end">Ops &amp; automation</text>
+  <line x1="24" y1="50" x2="406" y2="50" stroke="#2E263D" stroke-width="1"/>
+  <circle cx="29" cy="71.5" r="3.5" fill="#F472B6"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="76" font-size="13" font-weight="700" fill="#F5EFFA">Cloud &amp; containers</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="94" font-size="11.5" fill="#7D6E91">Debian, Alpine, Docker, Nginx, Cloudflare</text>
+  <circle cx="29" cy="107.5" r="3.5" fill="#C084FC"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="112" font-size="13" font-weight="700" fill="#F5EFFA">CI/CD &amp; mirroring</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="130" font-size="11.5" fill="#7D6E91">GitHub Actions, GitLab sync, Dependabot</text>
+  <circle cx="29" cy="143.5" r="3.5" fill="#F472B6"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="148" font-size="13" font-weight="700" fill="#F5EFFA">Tooling &amp; review</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="44" y="166" font-size="11.5" fill="#7D6E91">Python/Go tests &amp; GPG-signed PR reviews</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="474" y="36" font-size="15" font-weight="700" fill="#F5EFFA">Collaboration telemetry</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="856" y="36" font-size="11.5" fill="#7D6E91" text-anchor="end">Rolling 12 months</text>
+  <line x1="474" y1="50" x2="856" y2="50" stroke="#2E263D" stroke-width="1"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" x="474" y="88" font-size="21" font-weight="700" fill="#F5EFFA">62</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="474" y="105" font-size="11" fill="#7D6E91">Commits</text>
+  <line x1="561.5" y1="62" x2="561.5" y2="110" stroke="#2E263D" stroke-width="1"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" x="569.5" y="88" font-size="21" font-weight="700" fill="#F5EFFA">22</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="569.5" y="105" font-size="11" fill="#7D6E91">Pull requests</text>
+  <line x1="657" y1="62" x2="657" y2="110" stroke="#2E263D" stroke-width="1"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" x="665" y="88" font-size="21" font-weight="700" fill="#F5EFFA">7</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="665" y="105" font-size="11" fill="#7D6E91">PR reviews</text>
+  <line x1="752.5" y1="62" x2="752.5" y2="110" stroke="#2E263D" stroke-width="1"/>
+  <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" x="760.5" y="88" font-size="21" font-weight="700" fill="#F5EFFA">10</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="760.5" y="105" font-size="11" fill="#7D6E91">Issues</text>
+  <rect x="474" y="120" width="382" height="9" rx="4.5" fill="#251E33"/>
+  <g clip-path="url(#langbar)">
+    <rect x="474.00" y="120" width="315.36" height="9" fill="#3572A5"/>
+    <rect x="789.36" y="120" width="28.45" height="9" fill="#00ADD8"/>
+    <rect x="817.81" y="120" width="20.29" height="9" fill="#e34c26"/>
+    <rect x="838.10" y="120" width="17.90" height="9" fill="#f1e05a"/>
+  </g>
+  <circle cx="478" cy="144" r="4" fill="#3572A5"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="487" y="148" font-size="11.5" fill="#B3A5C4">Python 83%</text>
+  <circle cx="569" cy="144" r="4" fill="#00ADD8"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="578" y="148" font-size="11.5" fill="#B3A5C4">Go 7%</text>
+  <circle cx="630" cy="144" r="4" fill="#e34c26"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="639" y="148" font-size="11.5" fill="#B3A5C4">HTML 5%</text>
+  <circle cx="703" cy="144" r="4" fill="#f1e05a"/>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="712" y="148" font-size="11.5" fill="#B3A5C4">JavaScript 5%</text>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" x="474" y="176" font-size="10.5" fill="#7D6E91">13 public owned and collaborated repositories</text>
+</svg>
